@@ -1,65 +1,36 @@
 {
   "last_signal": {
-    "SOLUSD": "SOLUSD:SWEEP:S:2026-11-28T01:30:00+00:00",
+    "SOLUSD": "SOLUSD:SWEEP:S:2026-11-28T23:15:00+00:00",
     "ETHUSD": "ETHUSD:SWEEP:S:2026-11-28T17:15:00+00:00",
     "BTCUSD": "BTCUSD:SWEEP:S:2026-11-28T17:15:00+00:00"
   },
   "watch_setup": {
-    "BTCUSD": {
-      "id": "BTCUSD:SWEEP:S:2026-11-28T17:15:00+00:00",
-      "key": "BTCUSD",
+    "SOLUSD": {
+      "id": "SOLUSD:SWEEP:S:2026-11-28T23:15:00+00:00",
+      "key": "SOLUSD",
       "side": -1,
       "setup_name": "Liquidity High Sweep",
-      "grade": "B",
-      "score": 6.9,
+      "grade": "A",
+      "score": 7.6,
       "plan": {
-        "entry": 59626.2,
-        "zone_low": 59620.22542857142,
-        "zone_high": 59644.12371428571,
-        "stop": 59753.50928571428,
+        "entry": 70.63,
+        "zone_low": 70.62325714285714,
+        "zone_high": 70.65022857142857,
+        "stop": 70.80057142857143,
         "tps": [
-          59390.2,
-          59236.7,
-          59214.6
+          70.36,
+          70.25,
+          70.08
         ],
-        "risk": 127.30928571428376,
-        "atr15": 149.36428571428561,
-        "retest_confirm_buffer": 7.468214285714281,
+        "risk": 0.17057142857143504,
+        "atr15": 0.16857142857142954,
+        "retest_confirm_buffer": 0.008428571428571478,
         "structure_based": true,
-        "stop_structure": 59708.7
+        "stop_structure": 70.75
       },
-      "confirmation_end": "2026-11-28T17:15:00+00:00",
-      "created_at": "2026-11-28T17:46:24.849956+00:00",
-      "expires_at": "2026-11-28T18:15:00+00:00",
-      "touched": false,
-      "touch_time": null
-    },
-    "ETHUSD": {
-      "id": "ETHUSD:SWEEP:S:2026-11-28T17:15:00+00:00",
-      "key": "ETHUSD",
-      "side": -1,
-      "setup_name": "Liquidity High Sweep",
-      "grade": "B",
-      "score": 6.9,
-      "plan": {
-        "entry": 1654.24,
-        "zone_low": 1654.0286,
-        "zone_high": 1654.8742,
-        "stop": 1658.5355,
-        "tps": [
-          1647.19,
-          1645.41,
-          1641.22
-        ],
-        "risk": 4.295499999999947,
-        "atr15": 5.285000000000017,
-        "retest_confirm_buffer": 0.2642500000000009,
-        "structure_based": true,
-        "stop_structure": 1656.95
-      },
-      "confirmation_end": "2026-11-28T17:15:00+00:00",
-      "created_at": "2026-11-28T17:46:27.710799+00:00",
-      "expires_at": "2026-11-28T18:15:00+00:00",
+      "confirmation_end": "2026-11-28T23:15:00+00:00",
+      "created_at": "2026-11-28T23:32:25.176143+00:00",
+      "expires_at": "2026-11-29T00:15:00+00:00",
       "touched": false,
       "touch_time": null
     }
@@ -2473,6 +2444,6 @@
   "last_analysis_slot": {
     "BTCUSD": "2026-11-28T17:45:00+00:00",
     "ETHUSD": "2026-11-28T17:45:00+00:00",
-    "SOLUSD": "2026-11-28T17:45:00+00:00"
+    "SOLUSD": "2026-11-28T23:30:00+00:00"
   }
 }
